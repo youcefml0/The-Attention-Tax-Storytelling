@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>The Attention Tax — Social Media and Student Academic Impact</title>
+    <meta name="description" content="A scroll-based data story about how social media usage is associated with student focus, procrastination, productivity, and self-reported academic impact." />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#story">Skip to story</a>
+    <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+
+    <header class="site-header" aria-label="Page navigation">
+      <a class="brand" href="#top">The Attention Tax</a>
+      <nav>
+        <a href="#evidence">Evidence</a>
+        <a href="#methods">Methods</a>
+        <a href="#recommendations">Recommendations</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-bg" aria-hidden="true">
+          <span class="float-note note-1">new message</span>
+          <span class="float-note note-2">short break?</span>
+          <span class="float-note note-3">1 more video</span>
+          <span class="float-note note-4">notification</span>
+        </div>
+        <div class="hero-copy reveal">
+          <p class="eyebrow">Impact of Social Media Usage on Student Academic Performance</p>
+          <h1 id="hero-title">The Attention Tax</h1>
+          <p class="subtitle">A data story about how social media use is linked to focus, procrastination, productivity, and self-reported academic impact among students.</p>
+          <p class="hero-lede">A student opens their notes. One notification appears. They check it quickly. Then another app. Then a message. Ten minutes later, the notebook is still open — but the study session has already changed.</p>
+          <div class="hero-actions" aria-label="Story actions">
+            <a class="button primary" href="#story">Start the story</a>
+            <a class="button ghost" href="#methods">See methodology</a>
+          </div>
+        </div>
+        <div class="hero-card reveal delay-1" aria-label="Dataset headline statistics">
+          <div class="metric-large"><span id="heroStudents">1,501</span><small>students</small></div>
+          <div class="metric-grid" id="headlineStats"></div>
+        </div>
+        <div class="scroll-cue" aria-hidden="true">Scroll</div>
+      </section>
+
+      <section class="intro-section" id="story">
+        <div class="article-text reveal">
+          <p class="kicker">The question</p>
+          <h2>It is not only how long students scroll. It is when scrolling interrupts studying.</h2>
+          <p>Social media is part of student life, so this story avoids the easy moral panic. The goal is narrower and more useful: to examine which student behaviors are most strongly associated with reported academic impact.</p>
+          <p>The dataset does not include GPA, grades, exam scores, or sleep duration. It captures self-reported habits and outcomes. That means every claim here uses careful language: <strong>linked to</strong>, <strong>associated with</strong>, or <strong>reported</strong>.</p>
+        </div>
+      </section>
+
+      <section class="data-strip reveal" aria-label="Data summary">
+        <div>
+          <span class="stat-value">19</span>
+          <span class="stat-label">survey columns</span>
+        </div>
+        <div>
+          <span class="stat-value">52.5%</span>
+          <span class="stat-label">use social media more than 3 hours/day</span>
+        </div>
+        <div>
+          <span class="stat-value">53.0%</span>
+          <span class="stat-label">use social media during study often/always</span>
+        </div>
+        <div>
+          <span class="stat-value">49.8%</span>
+          <span class="stat-label">report academic impact often/always</span>
+        </div>
+      </section>
+
+      <section class="scrolly" id="evidence" aria-labelledby="profile-title">
+        <div class="sticky-graphic chart-card reveal">
+          <div class="chart-heading">
+            <p class="kicker">Student usage profile</p>
+            <h2 id="profile-title">Heavy use is common</h2>
+            <p>More than half of the students in the dataset report using social media for more than three hours a day.</p>
+          </div>
+          <div id="usageWaffle" class="chart" role="img" aria-label="Waffle chart showing distribution of daily social media hours"></div>
+        </div>
+        <div class="story-steps">
+          <article class="story-step reveal">
+            <span class="step-number">01</span>
+            <h3>First, meet the sample.</h3>
+            <p>The analysis uses 1,501 student responses. Each response describes daily social media use, study-time checking, focus reduction, procrastination, productivity, and academic impact.</p>
+          </article>
+          <article class="story-step reveal">
+            <span class="step-number">02</span>
+            <h3>The largest group is heavy users.</h3>
+            <p>Students reporting more than three hours of daily social media use form the largest usage group. That does not prove harm, but it makes heavy use the right place to start.</p>
+          </article>
+          <article class="story-step reveal">
+            <span class="step-number">03</span>
+            <h3>The story needs more than screen time.</h3>
+            <p>Total time is useful, but it is a blunt measure. Three hours after finishing homework is not the same as three hours broken into a study session.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="feature-section" aria-labelledby="hours-title">
+        <div class="article-text reveal">
+          <p class="kicker">First evidence</p>
+          <h2 id="hours-title">More scrolling is linked to more reported academic impact.</h2>
+          <p>The first pattern is clear: students with higher daily social media use are more likely to report academic impact often or always.</p>
+        </div>
+        <div class="wide-chart chart-card reveal">
+          <div class="chart-heading horizontal">
+            <div>
+              <p class="kicker">Academic impact by daily usage</p>
+              <h3>Frequent academic impact rises with daily social media hours</h3>
+            </div>
+            <p class="chart-note">Outcome: AcademicImpact = Often/Always</p>
+          </div>
+          <div id="hoursImpact" class="chart tall" role="img" aria-label="Lollipop chart showing academic impact by social media hours"></div>
+        </div>
+      </section>
+
+      <section class="turning-point" aria-labelledby="twist-title">
+        <div class="article-text reveal">
+          <p class="kicker">Narrative turn</p>
+          <h2 id="twist-title">But the sharper pattern appears inside the study session.</h2>
+          <p>When social media moves from free time into study time, the relationship becomes steeper. The issue is no longer just screen time. It is interrupted attention.</p>
+        </div>
+      </section>
+
+      <section class="scrolly reverse" aria-labelledby="study-title">
+        <div class="sticky-graphic chart-card reveal">
+          <div class="chart-heading">
+            <p class="kicker">Study-time use</p>
+            <h2 id="study-title">The study session is the danger zone</h2>
+            <p>Among students who always use social media while studying, 78.9% report academic impact often or always.</p>
+          </div>
+          <div id="studyImpact" class="chart" role="img" aria-label="Bar chart showing academic impact by social media use during study"></div>
+        </div>
+        <div class="story-steps">
+          <article class="story-step reveal">
+            <span class="step-number">04</span>
+            <h3>Rare study-time use looks different.</h3>
+            <p>Students who rarely use social media during study report frequent academic impact at much lower rates.</p>
+          </article>
+          <article class="story-step reveal">
+            <span class="step-number">05</span>
+            <h3>Often and always are the break point.</h3>
+            <p>The jump is not subtle. Frequent study-time use aligns with much higher reported academic impact.</p>
+          </article>
+          <article class="story-step reveal">
+            <span class="step-number">06</span>
+            <h3>This is the core of the story.</h3>
+            <p>The data points toward a practical idea: protect the study window, not the entire day.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="feature-section" aria-labelledby="cluster-title">
+        <div class="article-text reveal">
+          <p class="kicker">The interruption chain</p>
+          <h2 id="cluster-title">Heavy use travels with a cluster of interrupted-study behaviors.</h2>
+          <p>Heavy users are much more likely to report study-time use, focus reduction, procrastination, delay, time lost, coursework distraction, and productivity impact. The pattern is broader than one app or one habit.</p>
+        </div>
+        <div class="wide-chart chart-card reveal">
+          <div class="chart-heading horizontal">
+            <div>
+              <p class="kicker">Low use vs heavy use</p>
+              <h3>The interruption cluster</h3>
+            </div>
+            <p class="chart-note">Percent of students in each daily usage group</p>
+          </div>
+          <div id="clusterChart" class="chart tall" role="img" aria-label="Small multiple chart comparing interruption behaviors by low and heavy social media usage"></div>
+        </div>
+      </section>
+
+      <section class="split-evidence" aria-labelledby="cliff-title">
+        <div class="article-text reveal">
+          <p class="kicker">Strongest warning signals</p>
+          <h2 id="cliff-title">Procrastination and study delay form the clearest cliffs.</h2>
+          <p>When students say social media often or always causes procrastination or delayed study, frequent academic impact becomes the norm in the dataset.</p>
+        </div>
+        <div class="two-charts">
+          <div class="chart-card reveal">
+            <div class="chart-heading">
+              <p class="kicker">Procrastination</p>
+              <h3>The procrastination cliff</h3>
+            </div>
+            <div id="procrastinationChart" class="chart" role="img" aria-label="Chart showing academic impact by procrastination frequency"></div>
+          </div>
+          <div class="chart-card reveal delay-1">
+            <div class="chart-heading">
+              <p class="kicker">Study delay</p>
+              <h3>When scrolling delays studying</h3>
+            </div>
+            <div id="delayChart" class="chart" role="img" aria-label="Chart showing academic impact by study delay frequency"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="feature-section" aria-labelledby="focus-title">
+        <div class="article-text reveal">
+          <p class="kicker">Focus mechanism</p>
+          <h2 id="focus-title">Focus is where the cost becomes visible.</h2>
+          <p>Before performance changes, students often feel the study session becoming harder to control. The largest jump appears among students who report moderate or significant focus reduction.</p>
+        </div>
+        <div class="wide-chart chart-card reveal">
+          <div class="chart-heading horizontal">
+            <div>
+              <p class="kicker">Focus reduction</p>
+              <h3>Academic impact rises sharply with reported focus reduction</h3>
+            </div>
+            <p class="chart-note">Outcome: AcademicImpact = Often/Always</p>
+          </div>
+          <div id="focusChart" class="chart tall" role="img" aria-label="Bar chart showing academic impact by focus reduction"></div>
+        </div>
+      </section>
+
+      <section class="insight-section" aria-labelledby="association-title">
+        <div class="article-text reveal">
+          <p class="kicker">Main insight</p>
+          <h2 id="association-title">Hours matter, but study behaviors matter more.</h2>
+          <p>The strongest associations with academic impact are not age, gender, or platform. They are behavioral: delay, time lost, procrastination, coursework distraction, checking, and focus reduction.</p>
+        </div>
+        <div class="wide-chart chart-card dark-card reveal">
+          <div class="chart-heading horizontal">
+            <div>
+              <p class="kicker">Ordinal association summary</p>
+              <h3>Variables most linked to AcademicImpact</h3>
+            </div>
+            <p class="chart-note">Ordinal association, not causation</p>
+          </div>
+          <div id="associationChart" class="chart tall" role="img" aria-label="Ranked bar chart of ordinal associations with academic impact"></div>
+        </div>
+      </section>
+
+      <section class="feature-section muted-section" aria-labelledby="platform-title">
+        <div class="article-text reveal">
+          <p class="kicker">Context, not the main story</p>
+          <h2 id="platform-title">Platforms describe the sample, but they do not explain the pattern alone.</h2>
+          <p>The platform distribution is useful context. Still, the strongest evidence is about behaviors during study, not about blaming a single platform.</p>
+        </div>
+        <div class="wide-chart chart-card reveal">
+          <div class="chart-heading horizontal">
+            <div>
+              <p class="kicker">Most-used platform</p>
+              <h3>Where students report spending the most time</h3>
+            </div>
+            <p class="chart-note">Descriptive only</p>
+          </div>
+          <div id="platformChart" class="chart" role="img" aria-label="Bar chart showing most used social media platform distribution"></div>
+        </div>
+      </section>
+
+      <section class="method-section" id="methods" aria-labelledby="methods-title">
+        <div class="article-text reveal">
+          <p class="kicker">Methodology and limits</p>
+          <h2 id="methods-title">What the data can and cannot say.</h2>
+          <p>This project is strongest when it is careful. The analysis shows relationships in self-reported survey data. It does not prove that social media directly causes lower grades.</p>
+        </div>
+        <div class="method-grid">
+          <article class="method-card reveal">
+            <h3>Cleaned categories</h3>
+            <p>Whitespace was trimmed across all categorical values. Invalid UsageLimitation entries containing the original question text were treated as missing.</p>
+          </article>
+          <article class="method-card reveal delay-1">
+            <h3>Outcome variable</h3>
+            <p>The main outcome is self-reported <strong>AcademicImpact</strong>. The charts focus on the share answering Often or Always.</p>
+          </article>
+          <article class="method-card reveal delay-2">
+            <h3>No GPA variable</h3>
+            <p>The dataset does not contain actual grades, exam scores, GPA, or sleep duration. The site therefore avoids fake grade and sleep charts.</p>
+          </article>
+          <article class="method-card reveal delay-3">
+            <h3>Association, not causation</h3>
+            <p>Ordinal associations summarize how ordered responses move together. They should be read as evidence of relationship, not proof of direct cause.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="recommendations" id="recommendations" aria-labelledby="rec-title">
+        <div class="article-text reveal">
+          <p class="kicker">Recommendations</p>
+          <h2 id="rec-title">Protect the study window.</h2>
+          <p>The practical lesson is not to remove social media from student life. The data points to a more realistic strategy: remove social media from the moments that require deep focus.</p>
+        </div>
+        <div class="rec-grid">
+          <article class="rec-card reveal">
+            <span>01</span>
+            <h3>Start with a phone-free first block</h3>
+            <p>Keep the first 25–30 minutes of studying free from social media. The goal is to enter focus before any checking begins.</p>
+          </article>
+          <article class="rec-card reveal delay-1">
+            <span>02</span>
+            <h3>Turn notifications into a study boundary</h3>
+            <p>Mute notifications during study sessions. The dataset shows that interruption behaviors are strongly linked to reported academic impact.</p>
+          </article>
+          <article class="rec-card reveal delay-2">
+            <span>03</span>
+            <h3>Schedule breaks after work, not inside it</h3>
+            <p>Breaks can help, but repeated checking can turn a break into a second task. Put social media after the study block.</p>
+          </article>
+          <article class="rec-card reveal delay-3">
+            <span>04</span>
+            <h3>Track delay, not just screen time</h3>
+            <p>If social media delays starting homework, that is a stronger warning signal than total hours alone.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing" aria-labelledby="closing-title">
+        <div class="closing-card reveal">
+          <p class="kicker">Conclusion</p>
+          <h2 id="closing-title">The real cost of scrolling is often attention.</h2>
+          <p>The question is not whether students should use social media. The question is whether social media is allowed to interrupt the work that matters most.</p>
+          <p class="final-line">Less interruption. Better focus. Stronger study time.</p>
+        </div>
+      </section>
+    </main>
+
+    <div id="tooltip" role="status" aria-live="polite"></div>
+    <script src="data/story-data.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
